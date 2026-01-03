@@ -1,0 +1,4 @@
+[submodule "wgpu-native"]
+	path = wgpu-native
+	url = https://github.com/yglukhov/wgpu-native.git
+	branch = hal-interop
